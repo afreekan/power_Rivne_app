@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_compact_label">Світло Рівне: компактний</string>
+    <string name="widget_compact_description">Черга, статус світла, час наступної зміни та короткий відлік</string>
+    <string name="widget_wide_label">Світло Рівне: графік</string>
+    <string name="widget_wide_description">Статус, шкала 24 години, найближчі інтервали та кнопка оновлення</string>
+</resources>
